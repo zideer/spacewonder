@@ -1,0 +1,1707 @@
+{
+  "generatedAt": "2026-12-10",
+  "policy": "本站所有图片均为本地文件，无远程图片依赖。插画为程序化原创 SVG，依据 NASA、ESA、IAU、中国国家航天局公开资料绘制，属于示意图，不是真实照片，也不冒充真实天文摄影。",
+  "total": 170,
+  "images": [
+    {
+      "file": "assets/images/brand/logo.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "页头、页脚、网站图标",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/hero/hero-space.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "首页 Hero 主视觉",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/topics/earth-moon.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "专题「地球与月球」封面",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/topics/solar-system.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "专题「太阳系大冒险」封面",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/topics/stars.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "专题「恒星诞生与死亡」封面",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/topics/galaxies.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "专题「银河系与星系世界」封面",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/topics/black-holes.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "专题「黑洞与极端天体」封面",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/topics/universe.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "专题「宇宙起源与奥秘」封面",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/topics/space-history.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "专题「人类航天探索史」封面",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/topics/china-space.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "专题「中国航天探索」封面",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/topics/space-probes.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "专题「太空探测器与望远镜」封面",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/topics/exoplanets.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "专题「地外生命与宜居星球」封面",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/topics/space-life.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "专题「太空生活与未来科技」封面",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/topics/astronomy.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "专题「天文观测与科学思维」封面",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/planets/mercury.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "天体「水星」插画",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/planets/venus.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "天体「金星」插画",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/planets/earth.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "天体「地球」插画",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/planets/mars.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "天体「火星」插画",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/planets/jupiter.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "天体「木星」插画",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/planets/saturn.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "天体「土星」插画",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/planets/uranus.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "天体「天王星」插画",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/planets/neptune.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "天体「海王星」插画",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/planets/pluto.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "天体「冥王星」插画",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/planets/sun.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "天体「太阳」插画",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/planets/moon.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "月球插画",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/tools/solar-system.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "工具「太阳系互动探索器」入口插画",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/tools/universe-scale.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "工具「宇宙尺度探索器」入口插画",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/tools/black-hole.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "工具「黑洞探索模拟器」入口插画",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/tools/rocket-lab.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "工具「火箭发射实验室」入口插画",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/tools/moon-phases.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "工具「月相模拟器」入口插画",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/tools/planet-weight.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "工具「行星重量计算器」入口插画",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/tools/star-life.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "工具「恒星生命周期模拟器」入口插画",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/tools/light-year.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "工具「光年与宇宙距离计算器」入口插画",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/characters/astronaut.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "品牌角色：astronaut",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/characters/robot.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "品牌角色：robot",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/characters/star.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "品牌角色：star",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/probes/voyager.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "航天器「旅行者号」插画",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/probes/hubble.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "航天器「哈勃空间望远镜」插画",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/probes/jwst.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "航天器「詹姆斯·韦布空间望远镜」插画",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/probes/tianwen.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "航天器「天问一号」插画",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/probes/chang-e.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "航天器「嫦娥探测器」插画",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/probes/tiangong.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "航天器「天宫空间站」插画",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/probes/beidou.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "航天器「北斗卫星」插画",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/probes/apollo.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "航天器「阿波罗登月舱」插画",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/probes/sputnik.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "航天器「斯普特尼克 1 号」插画",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/probes/iss.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "航天器「国际空间站」插画",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/probes/rover.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "航天器「火星车」插画",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/stargazing-basics.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「第一次观星，要准备什么？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/constellations.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「星座是怎么划分的？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/polaris.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「怎样找到北极星？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/star-maps.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「星图怎么用？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/meteor-shower.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「流星雨是怎么来的？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/telescopes.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「望远镜为什么能看得更远？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/binoculars.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「双筒望远镜适合观星吗？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/eclipse-safety.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「看日食，怎样才安全？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/light-year.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「光年到底是什么单位？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/au-and-magnitude.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「天文单位和星等是什么？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/spectra-redshift.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「光谱和红移能告诉我们什么？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/astrophotography.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「怎样拍下美丽的星空？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/scientific-method.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「科学家怎样研究看不见的星球？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/what-is-black-hole.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「黑洞到底是什么？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/event-horizon.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「事件视界：黑洞的“不归路”」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/black-hole-formation.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「黑洞是怎样诞生的？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/stellar-black-hole.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「恒星级黑洞：藏在星光里的“小黑点”」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/supermassive-black-hole.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「超大质量黑洞：星系中心的巨兽」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/accretion-disk.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「吸积盘：黑洞为什么会发光？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/gravitational-lensing.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「引力透镜：黑洞的“宇宙放大镜”」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/gravitational-waves.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「引力波：时空也会“荡起涟漪”」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/hawking-radiation.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「霍金辐射：黑洞会慢慢蒸发吗？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/pulsars-magnetars.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「脉冲星与磁星：宇宙的灯塔和超级磁铁」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/china-space-history.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「中国航天是怎样一步步走来的？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/dongfanghong.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「东方红一号是怎么上天的？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/shenzhou.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「神舟飞船是怎样把人送进太空的？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/tiangong.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「中国空间站是怎么建成的？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/chang-e.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「嫦娥探月工程做了什么？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/yutu.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「玉兔号月球车是怎样工作的？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/tianwen.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「天问一号是怎样去火星的？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/beidou.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「北斗卫星导航是怎样工作的？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/china-deep-space.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「中国深空探测还要去哪里？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/earth-shape.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「地球到底是什么形状？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/earth-structure.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「地球里面藏着什么？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/earth-rotation.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「地球自转：谁在让白天和黑夜轮班？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/earth-seasons.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「四季是怎么来的？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/earth-atmosphere.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「地球的大气层：生命的保护罩」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/earth-magnetic-field.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「地球磁场：看不见的防护伞」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/moon-origin.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「月球是怎么来的？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/moon-phases.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「月亮为什么会“变胖变瘦”？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/eclipses.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「日食和月食：天空中的“遮挡游戏”」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/tides.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「潮汐：月亮拉动了大海」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/exoplanets.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「我们怎样发现别的星星的行星？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/habitable-zone.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「宜居带：温度刚好的“金发姑娘区”」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/transit-method.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「凌星法：看星星“眨一下眼”」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/biosignatures.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「生物特征信号：大气里的“生命指纹”」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/mars-life.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「火星上曾经有生命吗？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/europa.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「木卫二：冰壳下藏着一片海洋」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/enceladus.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「土卫二：南极喷出的水汽」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/titan.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「土卫六：下着甲烷雨的卫星」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/seti.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「SETI：倾听宇宙的“电话”」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/fermi-paradox.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「费米悖论：他们都在哪里？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/what-is-galaxy.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「星系到底是什么？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/milky-way.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「银河系：我们的宇宙家园」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/sun-in-milkyway.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「太阳在银河系里的位置」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/galaxy-types.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「星系的形状有几种？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/andromeda.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「仙女座星系：最近的大家伙」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/galaxy-collision.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「星系会相撞吗？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/galaxy-clusters.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「星系团和星系群」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/cosmic-web.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「宇宙网：星系排列成大尺度结构」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/sun-star.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「太阳是一颗恒星」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/sun-energy.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「太阳的能量从哪里来？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/solar-activity.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「太阳活动与空间天气」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/solar-system-formation.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「太阳系是怎样诞生的？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/planetary-scales.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「太阳系的真实尺度」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/rocky-planets.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「岩石行星：水星、金星、地球、火星」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/gas-giants.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「气态巨行星：木星、土星、天王星、海王星」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/dwarf-planets.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「矮行星与冥王星」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/asteroids.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「小行星带：太阳系的“碎石场”」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/comets.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「彗星：拖着长尾巴的“脏雪球”」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/meteors.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「流星与陨石：夜空中的闪光」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/kuiper-belt.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「柯伊伯带：太阳系的冰库」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/oort-cloud.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「奥尔特云：太阳系最远的边界」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/why-explore-space.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「我们为什么要探索太空？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/early-rockets.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「火箭是怎么一步步造出来的？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/sputnik.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「第一颗人造卫星是怎样上天的？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/gagarin.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「加加林怎样成为太空第一人？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/spacewalk.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「第一次太空行走有多危险？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/apollo.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「阿波罗怎样把人送上月球？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/space-shuttle.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「航天飞机为什么像飞机一样返回？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/iss.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「国际空间站上怎样生活？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/commercial-space.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「商业航天为什么突然火了？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/future-deep-space.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「人类下一步要去哪里？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/astronaut-life.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「宇航员在太空的一天」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/weightlessness.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「太空中为什么会失重？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/spacesuit.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「舱外航天服为什么这么笨重？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/space-food.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「太空食品是怎么做出来的？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/space-sleep.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「在太空怎么睡觉？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/space-medicine.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「长期在太空，身体会怎样变化？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/space-plants.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「太空里能种菜吗？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/rocket-principle.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「火箭为什么能在真空里加速？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/moon-base.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「月球基地离我们还有多远？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/mars-base.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「火星基地为什么还只是设想？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/voyager.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「旅行者号现在飞到哪里了？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/pioneer.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「先驱者号：最早穿过小行星带的探测器」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/deep-space-communication.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「几十亿千米外，信号怎样传回地球？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/hubble.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「哈勃望远镜：在太空看宇宙」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/jwst.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「韦布望远镜为什么装黄金镜面？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/chinese-space-telescope.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「中国的太空望远镜：从“慧眼”到“巡天”」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/mars-rovers.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「火星车怎样在另一个星球上开车？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/probe-power.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「探测器在深空怎么获得电力？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/probe-navigation.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「探测器怎样在太空中找到方向？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/what-is-star.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「恒星到底是什么？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/star-colors.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「星星为什么有不同颜色？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/star-mass.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「恒星的质量有多重要？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/fusion.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「核聚变：恒星的能量发动机」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/star-birth.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「恒星是怎样诞生的？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/nebula.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「星云：宇宙中的云雾」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/red-giant.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「红巨星：恒星的中年膨胀」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/white-dwarf.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「白矮星：恒星留下的炽热核心」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/supernova.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「超新星：恒星最壮烈的告别」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/neutron-star.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「中子星：一勺重达几亿吨」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/stellar-remnants.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「恒星遗骸：死亡之后的星际循环」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/big-bang.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「大爆炸：宇宙从何开始？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/redshift.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「红移：宇宙膨胀的“指纹”」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/cosmic-microwave-background.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「宇宙微波背景：宇宙的“婴儿照”」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/universe-expansion.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「宇宙在膨胀，为什么我们没被“吹散”？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/dark-matter.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「暗物质：看不见的“宇宙骨架”」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/dark-energy.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「暗能量：让宇宙加速膨胀的谜」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/observable-universe.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「可观测宇宙：我们能看多远？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/multiverse.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「多重宇宙：我们只是其中一个宇宙吗？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/universe-future.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「宇宙的未来：会怎样结束？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    },
+    {
+      "file": "assets/images/articles/cosmic-questions.svg",
+      "source": "SpaceWonder 原创程序化 SVG 插画",
+      "original": "由 scripts/generate-images.mjs 依据公开天文资料绘制",
+      "license": "本站原创，CC BY 4.0（转载需署名 SpaceWonder）",
+      "credit": "SpaceWonder",
+      "aiOriginal": true,
+      "usage": "文章「宇宙还有哪些未解之谜？」头图",
+      "note": "示意图，非真实照片；比例经过艺术化处理，不代表真实尺度。"
+    }
+  ]
+}

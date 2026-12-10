@@ -1,0 +1,20 @@
+{
+  "name": "spacewonder",
+  "private": true,
+  "version": "1.0.0",
+  "description": "SpaceWonder — 奇妙宇宙探索馆：面向中国小学生的中文宇宙探索与天文学教育网站",
+  "type": "module",
+  "scripts": {
+    "art": "node scripts/generate-images.mjs",
+    "gen": "node scripts/generate-pages.mjs",
+    "dev": "npm run art && node scripts/generate-pages.mjs --base=/ && vite",
+    "build": "npm run art && node scripts/generate-pages.mjs --base=/spacewonder/ && vite build",
+    "preview": "vite preview --port 4173",
+    "check": "node scripts/check-site.mjs",
+    "shots": "node scripts/screenshots.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.2",
+    "vite": "^6.3.5"
+  }
+}

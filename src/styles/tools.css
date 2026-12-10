@@ -1,0 +1,929 @@
+/* ============================================================
+   SpaceWonder · 互动模拟器样式
+   ============================================================ */
+
+.tool-page {
+  padding-bottom: 40px;
+}
+
+.tool-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  padding-block: clamp(18px, 3vw, 30px);
+}
+
+.tool-head h1 {
+  font-size: clamp(1.8rem, 3.4vw, 2.6rem);
+  margin: 8px 0 8px;
+}
+
+.tool-head p {
+  color: var(--ink-2);
+  max-width: 62ch;
+  font-size: 0.95rem;
+  line-height: 1.85;
+}
+
+.tool-head__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.tool-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 330px;
+  gap: 20px;
+  align-items: start;
+}
+
+.tool-layout--wide {
+  grid-template-columns: minmax(0, 1fr) 360px;
+}
+
+.tool-stage {
+  position: relative;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--line-strong);
+  background: radial-gradient(900px 500px at 50% 0%, #14224A, #070D20 72%);
+  overflow: hidden;
+  min-height: 420px;
+}
+
+.tool-stage > svg,
+.tool-stage > canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.tool-stage > canvas {
+  height: 100%;
+  position: absolute;
+  inset: 0;
+}
+
+.tool-stage__badge {
+  position: absolute;
+  top: 14px;
+  left: 16px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: rgba(5, 10, 24, 0.6);
+  border: 1px solid var(--line);
+  backdrop-filter: blur(8px);
+  font-size: 0.7rem;
+  color: var(--ink-3);
+}
+
+.tool-stage__hint {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 0.7rem;
+  color: var(--ink-4);
+  padding: 18px 16px 12px;
+  background: linear-gradient(180deg, rgba(7, 13, 32, 0), rgba(7, 13, 32, 0.78) 62%);
+  pointer-events: none;
+}
+
+.tool-panel {
+  padding: 20px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--line);
+  background: rgba(15, 26, 54, 0.78);
+  display: grid;
+  gap: 16px;
+}
+
+.tool-panel h2 {
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin-bottom: 2px;
+}
+
+.control {
+  display: grid;
+  gap: 6px;
+}
+
+.control__label {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 0.84rem;
+  color: var(--ink-2);
+}
+
+.control__label output,
+.control__label b {
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  color: var(--gold);
+  font-weight: 600;
+}
+
+.control input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 5px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, rgba(85, 198, 213, 0.7), rgba(118, 102, 197, 0.5));
+  outline: none;
+}
+
+.control input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--gold);
+  border: 3px solid #0C1530;
+  box-shadow: 0 0 0 1px rgba(255, 213, 106, 0.6), 0 4px 10px rgba(0, 0, 0, 0.4);
+  cursor: pointer;
+}
+
+.control input[type="range"]::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--gold);
+  border: 3px solid #0C1530;
+  cursor: pointer;
+}
+
+.control__hint {
+  font-size: 0.7rem;
+  color: var(--ink-4);
+  line-height: 1.5;
+}
+
+.control-num {
+  width: 100%;
+  padding: 9px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--line-strong);
+  background: rgba(5, 10, 24, 0.5);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  outline: none;
+}
+
+.control-num:focus {
+  border-color: rgba(85, 198, 213, 0.6);
+}
+
+.control-select {
+  width: 100%;
+  padding: 9px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--line-strong);
+  background: rgba(5, 10, 24, 0.6);
+  color: var(--ink);
+  outline: none;
+}
+
+.control-select option {
+  background: #0E1836;
+}
+
+.btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.readout {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.readout__item {
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--line);
+}
+
+.readout__item span {
+  display: block;
+  font-size: 0.68rem;
+  color: var(--ink-4);
+}
+
+.readout__item b {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  color: var(--gold);
+  font-weight: 600;
+}
+
+.readout__item--wide {
+  grid-column: span 2;
+}
+
+.tool-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  font-size: 0.72rem;
+  color: var(--ink-3);
+}
+
+.tool-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.tool-legend i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--c, var(--cyan));
+}
+
+.tool-note {
+  font-size: 0.74rem;
+  line-height: 1.7;
+  color: var(--ink-4);
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.tool-note strong {
+  color: var(--orange);
+  font-weight: 600;
+}
+
+/* ---------- 太阳系探索器 ---------- */
+
+.solar-stage {
+  aspect-ratio: 16 / 9;
+  min-height: 360px;
+}
+
+.solar-stage svg {
+  width: 100%;
+  height: 100%;
+}
+
+.solar-stage .planet-hit {
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.solar-stage .planet-hit:hover circle {
+  filter: brightness(1.25);
+}
+
+.orbit-ring {
+  fill: none;
+  stroke: rgba(158, 184, 232, 0.24);
+  stroke-dasharray: 4 7;
+  vector-effect: non-scaling-stroke;
+}
+
+.planet-node {
+  cursor: pointer;
+}
+
+.planet-node .planet-label {
+  font-size: 11px;
+  fill: #C3D0EA;
+  font-family: var(--font-sans);
+  text-anchor: middle;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.planet-node:hover .planet-label,
+.planet-node:focus-visible .planet-label,
+.planet-node.is-active .planet-label {
+  opacity: 1;
+}
+
+.solar-info {
+  display: grid;
+  gap: 10px;
+}
+
+.solar-info__head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.solar-info__head img {
+  width: 46px;
+  height: 46px;
+}
+
+.solar-info__head h3 {
+  font-size: 1.1rem;
+}
+
+.solar-info__head span {
+  display: block;
+  font-size: 0.7rem;
+  color: var(--ink-4);
+  font-family: var(--font-mono);
+  letter-spacing: 0.1em;
+}
+
+.solar-info__desc {
+  font-size: 0.83rem;
+  line-height: 1.7;
+  color: var(--ink-3);
+}
+
+.solar-info__facts {
+  display: grid;
+  gap: 6px;
+  font-size: 0.8rem;
+}
+
+.solar-info__facts div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px dashed var(--line);
+}
+
+.solar-info__facts span {
+  color: var(--ink-4);
+}
+
+.solar-info__facts b {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  color: var(--ink-2);
+  text-align: right;
+}
+
+.solar-planet-picker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.solar-planet-picker button {
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--line);
+  font-size: 0.72rem;
+  color: var(--ink-3);
+}
+
+.solar-planet-picker button[aria-pressed="true"] {
+  background: rgba(255, 213, 106, 0.16);
+  border-color: rgba(255, 213, 106, 0.45);
+  color: var(--gold);
+  font-weight: 600;
+}
+
+/* ---------- 宇宙尺度 ---------- */
+
+.scale-stage {
+  min-height: 460px;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+
+.scale-visual {
+  position: relative;
+  width: min(100%, 560px);
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+}
+
+.scale-visual__ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px dashed rgba(158, 184, 232, 0.22);
+  inset: 0;
+  animation: scale-rotate 90s linear infinite;
+}
+
+.scale-visual__core {
+  position: relative;
+  z-index: 2;
+  width: 46%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 12px;
+  background: radial-gradient(circle at 34% 30%, rgba(255, 255, 255, 0.22), rgba(85, 198, 213, 0.1) 45%, rgba(118, 102, 197, 0.16) 100%);
+  border: 1px solid rgba(85, 198, 213, 0.4);
+  box-shadow: 0 0 70px rgba(85, 198, 213, 0.2), inset 0 0 40px rgba(255, 255, 255, 0.06);
+}
+
+.scale-visual__core b {
+  display: block;
+  font-size: clamp(1.1rem, 2.4vw, 1.6rem);
+  color: #fff;
+  line-height: 1.2;
+}
+
+.scale-visual__core span {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: clamp(0.78rem, 1.4vw, 0.95rem);
+  color: var(--gold);
+  margin-top: 6px;
+}
+
+.scale-visual__core small {
+  display: block;
+  font-size: 0.7rem;
+  color: var(--ink-3);
+  margin-top: 4px;
+  line-height: 1.4;
+}
+
+@keyframes scale-rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.scale-levels {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 5px;
+  margin-top: 4px;
+}
+
+.scale-levels button {
+  padding: 7px 4px;
+  border-radius: 7px;
+  border: 1px solid var(--line);
+  font-size: 0.68rem;
+  color: var(--ink-4);
+  transition: all 0.16s;
+  line-height: 1.35;
+}
+
+.scale-levels button:hover {
+  color: var(--ink-2);
+  border-color: var(--line-strong);
+}
+
+.scale-levels button[aria-pressed="true"] {
+  background: rgba(85, 198, 213, 0.16);
+  border-color: rgba(85, 198, 213, 0.45);
+  color: #B6EFF6;
+  font-weight: 600;
+}
+
+.scale-compare {
+  display: grid;
+  gap: 6px;
+  font-size: 0.78rem;
+  color: var(--ink-3);
+}
+
+.scale-compare div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 5px 0;
+  border-bottom: 1px dashed var(--line);
+}
+
+.scale-compare b {
+  font-family: var(--font-mono);
+  color: var(--ink-2);
+  font-weight: 500;
+}
+
+/* ---------- 黑洞 ---------- */
+
+.bh-stage {
+  min-height: 480px;
+  aspect-ratio: 16 / 10;
+}
+
+.bh-stage canvas {
+  width: 100%;
+  height: 100%;
+}
+
+/* ---------- 火箭实验室 ---------- */
+
+.rocket-stage {
+  aspect-ratio: 16 / 9;
+  min-height: 380px;
+}
+
+.rocket-stage canvas {
+  width: 100%;
+  height: 100%;
+}
+
+.gauge-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.gauge {
+  padding: 10px;
+  border-radius: 10px;
+  background: rgba(5, 10, 24, 0.5);
+  border: 1px solid var(--line);
+  text-align: center;
+}
+
+.gauge span {
+  display: block;
+  font-size: 0.66rem;
+  color: var(--ink-4);
+}
+
+.gauge b {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 1rem;
+  color: var(--cyan);
+}
+
+/* ---------- 月相 ---------- */
+
+.moon-stage {
+  aspect-ratio: 16 / 10;
+  min-height: 420px;
+}
+
+.moon-stage svg {
+  width: 100%;
+  height: 100%;
+}
+
+.moon-phase-label {
+  font-size: 0.82rem;
+  color: var(--gold);
+  font-weight: 600;
+  text-align: center;
+}
+
+.moon-phase-desc {
+  font-size: 0.8rem;
+  line-height: 1.7;
+  color: var(--ink-3);
+  min-height: 4.5em;
+}
+
+.moon-timeline {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+}
+
+.moon-timeline button {
+  padding: 6px 2px;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+  font-size: 0.68rem;
+  color: var(--ink-4);
+  white-space: nowrap;
+}
+
+.moon-timeline button[aria-pressed="true"] {
+  border-color: rgba(255, 213, 106, 0.45);
+  color: var(--gold);
+  background: rgba(255, 213, 106, 0.1);
+}
+
+/* ---------- 重量计算 ---------- */
+
+.weight-stage {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 16px;
+  padding: 24px;
+  align-content: center;
+  min-height: 420px;
+}
+
+.weight-result {
+  text-align: center;
+  padding: 22px;
+  border-radius: var(--radius);
+  border: 1px solid rgba(85, 198, 213, 0.3);
+  background: radial-gradient(circle at 50% 0%, rgba(85, 198, 213, 0.16), rgba(10, 18, 40, 0.6));
+}
+
+.weight-result span {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--ink-3);
+}
+
+.weight-result b {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  color: var(--gold);
+  line-height: 1.2;
+  margin: 4px 0;
+}
+
+.weight-result small {
+  font-size: 0.76rem;
+  color: var(--ink-4);
+}
+
+.weight-bars {
+  display: grid;
+  gap: 8px;
+}
+
+.weight-bar {
+  display: grid;
+  grid-template-columns: 66px minmax(0, 1fr) 74px;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.76rem;
+  color: var(--ink-3);
+}
+
+.weight-bar__track {
+  height: 8px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.07);
+  overflow: hidden;
+}
+
+.weight-bar__track i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--cyan), var(--violet));
+  transition: width 0.4s var(--ease);
+}
+
+.weight-bar b {
+  font-family: var(--font-mono);
+  color: var(--ink-2);
+  font-weight: 500;
+  text-align: right;
+  font-size: 0.76rem;
+}
+
+.body-picker {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.body-picker button {
+  display: grid;
+  gap: 2px;
+  place-items: center;
+  padding: 8px 4px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  font-size: 0.72rem;
+  color: var(--ink-3);
+}
+
+.body-picker button img {
+  width: 34px;
+  height: 34px;
+}
+
+.body-picker button[aria-pressed="true"] {
+  border-color: rgba(255, 213, 106, 0.5);
+  background: rgba(255, 213, 106, 0.1);
+  color: var(--gold);
+}
+
+/* ---------- 恒星一生 ---------- */
+
+.star-stage {
+  min-height: 440px;
+  padding: 20px;
+  display: grid;
+  align-content: center;
+  gap: 18px;
+}
+
+.star-track {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+}
+
+.star-step {
+  flex: none;
+  width: 108px;
+  padding: 12px 8px;
+  text-align: center;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.03);
+  opacity: 0.4;
+  transition: all 0.3s;
+}
+
+.star-step.is-active {
+  opacity: 1;
+  border-color: rgba(255, 213, 106, 0.5);
+  background: rgba(255, 213, 106, 0.1);
+  box-shadow: 0 0 26px rgba(255, 213, 106, 0.16);
+  transform: translateY(-3px);
+}
+
+.star-step__dot {
+  width: 40px;
+  height: 40px;
+  margin: 0 auto 6px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #FFF6DA, var(--sc, #FFD56A) 46%, #7A3F10 100%);
+  box-shadow: 0 0 20px var(--sc, #FFD56A);
+}
+
+.star-step b {
+  display: block;
+  font-size: 0.76rem;
+  color: var(--ink);
+  line-height: 1.35;
+}
+
+.star-step span {
+  display: block;
+  font-size: 0.64rem;
+  color: var(--ink-4);
+  margin-top: 2px;
+}
+
+.star-arrow {
+  flex: none;
+  color: var(--ink-4);
+}
+
+.star-detail {
+  padding: 18px;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.03);
+  min-height: 130px;
+}
+
+.star-detail h3 {
+  font-size: 1rem;
+  margin-bottom: 6px;
+  color: var(--gold);
+}
+
+.star-detail p {
+  font-size: 0.86rem;
+  line-height: 1.8;
+  color: var(--ink-2);
+}
+
+.star-outcome {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.star-outcome span {
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--line);
+  font-size: 0.74rem;
+  color: var(--ink-3);
+}
+
+/* ---------- 光年计算 ---------- */
+
+.convert-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.distance-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+}
+
+.distance-table th,
+.distance-table td {
+  padding: 9px 10px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+
+.distance-table th {
+  color: var(--ink-4);
+  font-size: 0.71rem;
+  font-weight: 500;
+}
+
+.distance-table td {
+  color: var(--ink-2);
+}
+
+.distance-table td b {
+  font-family: var(--font-mono);
+  color: var(--gold);
+  font-weight: 500;
+}
+
+/* ---------- 工具底部 ---------- */
+
+.tool-explainer {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--gap);
+  margin-top: 28px;
+}
+
+.explainer-card {
+  padding: 20px;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.explainer-card h3 {
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.explainer-card h3 .icon {
+  color: var(--cyan);
+}
+
+.explainer-card p,
+.explainer-card li {
+  font-size: 0.82rem;
+  line-height: 1.75;
+  color: var(--ink-3);
+}
+
+.explainer-card ul {
+  display: grid;
+  gap: 5px;
+}
+
+.explainer-card li::before {
+  content: "·";
+  color: var(--gold);
+  margin-right: 6px;
+}
+
+@media (max-width: 900px) {
+  .tool-layout,
+  .tool-layout--wide {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .tool-stage {
+    min-height: 320px;
+  }
+
+  .scale-levels {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .moon-timeline {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .tool-explainer {
+    grid-template-columns: 1fr;
+  }
+}

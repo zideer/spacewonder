@@ -1,0 +1,26 @@
+node_modules/
+dist/
+
+# 构建生成的多页面入口（scripts/generate-pages.mjs）
+/index.html
+/404.html
+/about/
+/articles/
+/astronomy-guide/
+/challenges/
+/exploration-log/
+/for-parents/
+/missions/
+/planets/
+/scientists/
+/search/
+/tools/
+/topics/
+
+# 构建生成的静态资源与索引（scripts/generate-images.mjs、generate-pages.mjs）
+/public/
+
+# 系统与编辑器文件
+.DS_Store
+Thumbs.db
+*.log
