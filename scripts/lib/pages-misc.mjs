@@ -412,7 +412,7 @@ export function aboutPage() {
         <li><strong>待解决问题：</strong>科学家仍在研究的问题，例如暗物质的本质、宇宙早期的细节。</li>
         <li><strong>假说与设想：</strong>尚未获得确认的想法，例如多重宇宙、霍金辐射的观测验证。</li>
       </ul>
-      <div class="doc-note">数据采用公开近似值，并标注“约”。涉及航天任务日期与结果时，以中国国家航天局、NASA、ESA 等机构的公开信息为准。若发现错误，欢迎通过 GitHub 仓库提出。</div>
+      <div class="doc-note">数据采用公开近似值，并标注“约”。涉及航天任务日期与结果时，以中国国家航天局、NASA、ESA 等机构的公开信息为准。若发现错误，欢迎通过网站提供的反馈渠道提出。</div>
 
       <h2 id="images">图片与插画政策</h2>
       <p>本站所有图片都是本地文件，没有任何远程图片依赖。插画由项目脚本程序化生成，属于原创示意图，不是真实天文照片，也不冒充真实摄影。图片来源、授权与用途记录在 <code>src/data/image-sources.json</code> 中。</p>
@@ -427,7 +427,7 @@ export function aboutPage() {
       </ul>
 
       <h2 id="tech">技术说明</h2>
-      <p>网站使用 Vite 构建静态多页面站点，原生 JavaScript、CSS 与 SVG 实现交互，无前端框架依赖。所有模拟器都在浏览器本地运行，不上传数据。站点部署在 GitHub Pages 上，子页面可以直接访问和刷新。</p>
+      <p>网站使用 Vite 构建静态多页面站点，原生 JavaScript、CSS 与 SVG 实现交互，无前端框架依赖。所有模拟器都在浏览器本地运行，不上传数据。站点部署在静态托管服务上，子页面可以直接访问和刷新。</p>
 
       <h2 id="sources">主要资料来源</h2>
       <ul>
@@ -437,7 +437,6 @@ export function aboutPage() {
         <li>中国国家航天局、中国载人航天工程办公室：中国航天任务公开信息</li>
         <li>中国科学院国家天文台等公开科普资料</li>
       </ul>
-      <p style="margin-top:16px"><a class="btn btn--ghost btn--sm" href="${SITE.repo}" rel="noopener">${icon('external', { size: 14 })} 在 GitHub 上查看项目</a></p>
     </div>
   </section>`;
 
@@ -497,7 +496,7 @@ export function parentsPage() {
       </ul>
 
       <h2>六、内容边界</h2>
-      <p>本站不提供：恐怖或惊悚内容、未经证实的外星人传闻、危险的化学或推进剂配方、需要收集儿童个人信息的活动、付费或诱导消费功能。若发现不适宜内容，请通过 GitHub 仓库反馈。</p>
+      <p>本站不提供：恐怖或惊悚内容、未经证实的外星人传闻、危险的化学或推进剂配方、需要收集儿童个人信息的活动、付费或诱导消费功能。若发现不适宜内容，请通过网站提供的反馈渠道反馈。</p>
     </div>
   </section>`;
 

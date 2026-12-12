@@ -67,7 +67,7 @@ docs/screenshots/         真实页面截图
 
 ## 部署
 
-站点按 GitHub Pages 子目录部署，构建 base 为 `/spacewonder/`。构建后把 `dist/` 发布到 GitHub Pages 即可；页面内链接由生成脚本补全 base，静态资源使用根绝对路径交由 Vite 改写。
+站点按静态站点托管子目录部署，构建 base 为 `/spacewonder/`。构建后把 `dist/` 发布到静态站点托管即可；页面内链接由生成脚本补全 base，静态资源使用根绝对路径交由 Vite 改写。
 
 如果部署到其他路径，构建时传入对应 base：
 

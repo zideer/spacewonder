@@ -471,7 +471,7 @@ export function homePage() {
     url: SITE.origin,
     description: SITE.desc,
     inLanguage: 'zh-CN',
-    publisher: { '@type': 'Organization', name: 'SpaceWonder', url: SITE.repo },
+    publisher: { '@type': 'Organization', name: 'SpaceWonder', url: SITE.origin },
     potentialAction: {
       '@type': 'SearchAction',
       target: `${SITE.origin}search/?q={search_term_string}`,

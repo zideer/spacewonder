@@ -13,7 +13,6 @@ export const SITE = {
   slogan: '从地球出发，探索无限宇宙。',
   sloganEn: 'Explore the Universe. Discover the Unknown.',
   origin: 'https://zideer.github.io/spacewonder/',
-  repo: 'https://github.com/zideer/spacewonder',
   desc:
     '奇妙宇宙探索馆是面向中国小学 1—6 年级学生的中文宇宙探索网站：12 大专题、100 多篇科学文章、8 个互动模拟器，带你从地球出发，认识月球、太阳系、恒星、星系、黑洞与中国航天。',
   heroImage: '/assets/images/hero/hero-space.svg',
@@ -252,7 +251,6 @@ export function footer() {
             <li><a href="${url('exploration-log/')}">我的探索日志</a></li>
             <li><a href="${url('about/')}">关于本站与资料来源</a></li>
             <li><a href="${url('for-parents/')}">家长与教师指南</a></li>
-            <li><a href="${SITE.repo}" rel="noopener">GitHub 仓库</a></li>
           </ul>
         </div>
       </div>
